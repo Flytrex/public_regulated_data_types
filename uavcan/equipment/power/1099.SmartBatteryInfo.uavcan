@@ -1,4 +1,8 @@
 #
+# DEPRECATED: not used by the Flyhawk FC since Flyhawk 6.0 (smart battery v1
+# support removed). To be deleted.
+#
+#
 # Single smart battery info.
 #
 
