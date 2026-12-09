@@ -15,7 +15,6 @@ float32 radial_packing
 float32 total_wire_length_m
 float32 dead_wire_length_m
 float32 gearbox_ratio
-bool reverse_phase_sequence
 float32 torque_constant_Nm_A
 
 float32 homing_max_torque_Nm
