@@ -37,3 +37,5 @@ float16 power_W
 float32 energy_counter_J
 float16 net_current_A
 float16 lock_current_A
+
+uint16 unsafe_timeout_s
