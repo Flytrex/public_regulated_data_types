@@ -32,3 +32,4 @@ float32 delivery_package_detector_window_s
 uint8 delivery_max_retract_attempts
 float32 delivery_unhook_offset_m
 float32 min_package_weight_N
+uint16 unsafe_time_limit_s
